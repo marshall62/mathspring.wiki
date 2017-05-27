@@ -1,3 +1,3 @@
 Welcome to the mathspring wiki!
 
-Here is the documentation for QuickAuth
+Here is [Quick Auth Documentation](https://github.com/marshall62/mathspring/wiki/Quick-Auth-System)
