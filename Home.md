@@ -1,3 +1,3 @@
-Welcome to the mathspring wiki!
+Welcome to the Mathspring wiki!
 
-Here is [Quick Auth Documentation](https://github.com/marshall62/mathspring/wiki/Quick-Auth-System)
+Check out the sidebar for particular topics about Mathspring, such as [[Setting Up Mathspring]] and [[Quick Auth]].
