@@ -1,5 +1,5 @@
 # Basics
 **[[Setting Up Mathspring]]**  
-**[[The Servlet]]**
+**[[Servlets]]**
 # [[Quick Auth]]
 **[[Author's Guide to Quick Auth]]**
