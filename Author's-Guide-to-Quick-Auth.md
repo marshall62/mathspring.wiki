@@ -1,0 +1,3 @@
+For now, the guide has been being maintained as a [Google Doc](https://docs.google.com/document/d/1pQs9RhO0LfmnBhJRsnvduI4UfxLqSeSnfUfMkk4HRng/edit?ts=58740b42). However, if the authoring tool is converted to HTML in the future by a programmer, it would probably make more sense to migrate it here.
+
+For an advanced author, you may also be interested in the [[problemFormat specification]], which if understood would allow you to edit the problemFormat by hand (for example, to do a quick fix while working with the database, instead of loading it up in the [editor](http://tutor.mathspring.org/woj/WoAdmin?action=AdminEditProblemFormat)).
