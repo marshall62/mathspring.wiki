@@ -14,8 +14,10 @@ Install all of these first:
 
 # Troubleshooting the configuration
 You can run into a lot of issues during configuration, hopefully these fixes can iron it out for you.
+* It is best to run the database import through MySQL Workbench.
 * If the import fails due to `ROW_FORMAT`, you may need to manually edit the database import file-- any InnoDB tables with `ROW_FORMAT = FIXED` need to be changed to `ROW_FORMAT = COMPACT`.
 * You may be missing some database tables, which you'll have to manually copy over. In MySQL Workbench you can copy create statements for the tables and paste them into the statement field for your local copy, and then copy the row data and paste that.
+* Sometimes, mismatch of lowercase and uppercase in the query and table definitions may cause spurious `table does not exist` errors. To resolve this issue, drop the database, edit /etc/mysql/my.cnf and add `lower_case_table_names = 1` under the `[mysqld]` section. Follow this with a reimport of the database dump.
 * Some packages may be set to Java 1.5. You can fix this in IntelliJ's main settings, Compiler > Java Compiler, and removing the custom settings for each of the packages.
 
 # Working with GitHub
